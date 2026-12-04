@@ -14,6 +14,17 @@ tools for cases, clips and clinical sign-off.
 > **Training simulation, not a medical device.** The bundled clips are synthetic
 > placeholders and the case content is draft until a clinician signs it off in the app.
 
+## Team
+
+Built at IIT Jodhpur under Prof. Venkat Ram Reddy Ganuthula.
+
+| Member | Role |
+| --- | --- |
+| **Adithya Subhash** | Product and architecture lead |
+| **Tanisha Agrawal** | Case-picking engine (rules, metrics, simulation and tests); synthetic case clips and cloud deployment |
+| **Aditya Jain** | Research, clinical validation and go-to-market |
+| **Debjit Ghorai** | Research, clinical validation and go-to-market |
+
 ## What each role can do
 
 | Role | Can |
